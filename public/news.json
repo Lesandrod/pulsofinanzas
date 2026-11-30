@@ -1,5 +1,47 @@
 [
   {
+    "id": "noticia-1796014803623-317",
+    "category": "Mercados",
+    "title": "Oportunidades de Inversión ante la IA: Altos Rendimientos en Crédito de EE.UU. Pese al Riesgo de Recesión",
+    "summary": "Expertos gestores de fondos advierten que el auge de la inteligencia artificial podría desencadenar una recesión económica global. Sin embargo, destacan la inversión en centros de datos y recomiendan buscar altos rendimientos en el crédito de Estados Unidos como estrategia.",
+    "editorialComment": "En un escenario de incertidumbre y posibles rendimientos volátiles como el que plantean los gestores de fondos, entender cómo crecen tus inversiones es crucial. Nuestra calculadora de interés compuesto puede ayudarte a proyectar el crecimiento de tus activos a largo plazo, permitiéndote tomar decisiones informadas sobre dónde y cómo invertir para maximizar esos rendimientos, incluso ante los riesgos que la IA pueda presentar.",
+    "relatedTool": "tab-interes",
+    "sourceName": "CNBC Finance",
+    "sourceUrl": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+    "date": "30 de noviembre de 2026",
+    "timestamp": 1796014803633,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El imparable avance de la inteligencia artificial, si bien promete transformar múltiples sectores, también genera una creciente preocupación entre los gestores de fondos sobre su potencial para desencadenar una recesión económica global. Expertos en finanzas alertan sobre una mayor correlación en los mercados, lo que podría complicar la diversificación y la búsqueda de refugios seguros para el capital de los inversores.</p><p>Pese a estas advertencias, la infraestructura que sustenta la IA, como los centros de datos, emerge como un atractivo foco de inversión. Estos activos son cruciales para el procesamiento y almacenamiento de la vasta cantidad de datos que requiere la inteligencia artificial, lo que garantiza una demanda sostenida a largo plazo. Adicionalmente, los gestores sugieren que el mercado de crédito estadounidense presenta oportunidades para obtener altos rendimientos, lo que podría compensar la volatilidad inherente al panorama económico actual.</p><p>Esta perspectiva subraya la importancia de una estrategia de inversión bien informada y diversificada en tiempos de cambio tecnológico y económico. Los inversores deben ponderar el equilibrio entre el crecimiento explosivo impulsado por la IA y los riesgos asociados a una posible desaceleración. Evaluar cuidadosamente la asignación de capital se vuelve esencial para navegar un futuro donde la tecnología y la economía están cada vez más entrelazadas.</p>"
+  },
+  {
+    "id": "noticia-1796014807030-114",
+    "category": "Mercados",
+    "title": "Actualidad: 32 fotos del cóctel por el lanzamiento del proyecto Argentina LNG en español",
+    "summary": "Resumen de mercados: 32 fotos del cóctel por el lanzamiento del proyecto Argentina LNG. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
+    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Infobae",
+    "sourceUrl": "https://www.infobae.com/fotos/2026/11/30/32-fotos-del-coctel-por-el-lanzamiento-del-proyecto-argentina-lng/",
+    "date": "30 de noviembre de 2026",
+    "timestamp": 1796014807030,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El evento sobre <strong>\"32 fotos del cóctel por el lanzamiento del proyecto Argentina LNG\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
+  },
+  {
+    "id": "noticia-1796014808661-665",
+    "category": "Mercados",
+    "title": "Actualidad: Las divisas asiáticas caen y el dólar sube ante las apuestas de subida de tipos en diciembre en español",
+    "summary": "Resumen de mercados: Las divisas asiáticas caen y el dólar sube ante las apuestas de subida de tipos en diciembre. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
+    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://es.investing.com/news/forex-news/las-divisas-asiaticas-caen-y-el-dolar-sube-ante-las-apuestas-de-subida-de-tipos-en-diciembre-3945865",
+    "date": "30 de noviembre de 2026",
+    "timestamp": 1796014808662,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El evento sobre <strong>\"Las divisas asiáticas caen y el dólar sube ante las apuestas de subida de tipos en diciembre\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
+  },
+  {
     "id": "noticia-1795990850564-553",
     "category": "Mercados",
     "title": "Retraso del IPO de OpenAI a 2027: ¿Qué Implican los Mercados de Predicción y la Debilidad del Sector IA para tu Estrategia?",
@@ -306,47 +348,5 @@
     "timestamp": 1795746691945,
     "author": "Editorial Pulso Finanzas",
     "body": "<p>El año 2026 marca un antes y un después en la economía global, con las exportaciones de chips semiconductores superando por primera vez en la historia a las de petróleo y gas. Este hito, que ha llevado a muchos a proclamar los semiconductores como \"el nuevo petróleo\", es un claro reflejo de la profunda transformación que está experimentando el panorama económico mundial. La demanda insaciable de estos componentes críticos, alimentada principalmente por el explosivo auge de la inteligencia artificial, ha reconfigurado las cadenas de valor y las prioridades estratégicas a nivel planetario.</p><p>La inteligencia artificial, desde algoritmos complejos hasta el procesamiento masivo de datos, depende enteramente de la capacidad y eficiencia de los chips semiconductores. Este motor tecnológico no solo impulsa la innovación en sectores como la computación en la nube, la robótica y la automoción autónoma, sino que también establece un nuevo estándar para la competitividad económica. Las naciones y empresas que logren asegurar el suministro y desarrollar tecnologías de semiconductores de vanguardia estarán posicionadas para liderar la próxima era de crecimiento y desarrollo.</p><p>Este cambio estructural no es solo una anécdota estadística, sino un indicador de una redefinición de los pilares de la economía global. Implica un desplazamiento del poder geopolítico y económico desde los productores de materias primas fósiles hacia los innovadores y fabricantes de tecnología avanzada. Para los inversores y planificadores financieros, esta tendencia subraya la necesidad de diversificar carteras y considerar el potencial de crecimiento a largo plazo en el sector tecnológico, donde la capacidad de adaptación e innovación serán claves para navegar en esta nueva era económica.</p>"
-  },
-  {
-    "id": "noticia-1795746700440-837",
-    "category": "Mercados",
-    "title": "Martín Redrado alerta sobre política monetaria 'errática': Claves para entender el futuro de tus inversiones",
-    "summary": "Martín Redrado, expresidente del Banco Central, cuestionó la estrategia económica del gobierno, calificando la política monetaria como 'muy errática'. El análisis incluyó la estimación de reservas de libre disponibilidad y un recordatorio de su histórico conflicto con Cristina Kirchner.",
-    "editorialComment": "La advertencia de Redrado sobre una política monetaria errática subraya la importancia de una planificación financiera sólida para proteger tus ahorros. Ante un escenario de incertidumbre cambiaria y monetaria, contar con herramientas que te permitan controlar tus gastos y optimizar tu presupuesto es crucial. Descarga nuestras plantillas de ahorro y empieza a blindar tu economía personal frente a la volatilidad.",
-    "relatedTool": "tab-plantillas",
-    "sourceName": "Infobae",
-    "sourceUrl": "https://www.infobae.com/economia/2026/11/27/martin-redrado-cuestiono-el-rumbo-economico-del-gobierno-la-politica-monetaria-ha-sido-muy-erratica/",
-    "date": "27 de noviembre de 2026",
-    "timestamp": 1795746700440,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>Martín Redrado, una figura de peso en la economía argentina y expresidente del Banco Central, ha levantado una señal de alerta sobre el rumbo económico actual del Gobierno. Sus declaraciones, en las que calificó la política monetaria como “muy errática”, ponen el foco en la estabilidad y previsibilidad, aspectos fundamentales para la confianza de inversores y ahorristas. El análisis de Redrado no solo se centra en la coyuntura, sino que también ofrece una perspectiva crítica sobre la estrategia cambiaria y el programa financiero oficial.</p><p>En su detallado análisis, Redrado estimó que las divisas de libre disponibilidad del país rondan los USD 8.000 millones, una cifra que alimenta el debate sobre la fortaleza de las reservas y la capacidad de intervención del Banco Central. Además, el economista aprovechó la oportunidad para rememorar su conocida disputa con la entonces presidenta Cristina Kirchner en 2010, añadiendo una capa histórica a sus críticas y subrayando su experiencia en momentos de alta tensión económica y política.</p><p>Las palabras de Redrado tienen un peso considerable en los mercados y en la opinión pública, ya que provienen de una voz autorizada que ha gestionado las riendas de la política monetaria en el pasado. Sus cuestionamientos invitan a la reflexión sobre el impacto de la actual estrategia en la economía real, la inflación y, en última instancia, en el poder adquisitivo y las decisiones de inversión de los ciudadanos. Mantenerse informado y contar con herramientas de planificación financiera se vuelve esencial en este contexto de incertidumbre.</p>"
-  },
-  {
-    "id": "noticia-1795746704578-561",
-    "category": "Mercados",
-    "title": "Actualidad: Director de Huron Consulting James H. Roth vende 83.380 dólares en acciones en español",
-    "summary": "Resumen de mercados: Director de Huron Consulting James H. Roth vende 83.380 dólares en acciones. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
-    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://es.investing.com/news/insider-trading-news/director-de-huron-consulting-james-h-roth-vende-83380-dolares-en-acciones-93CH-3944908",
-    "date": "27 de noviembre de 2026",
-    "timestamp": 1795746704579,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El evento sobre <strong>\"Director de Huron Consulting James H. Roth vende 83.380 dólares en acciones\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
-  },
-  {
-    "id": "noticia-1795715866638-861",
-    "category": "Bolsa de Valores",
-    "title": "Aprenda de Nvidia: La Volatilidad Extrema y los Peligros de los ETFs de Acciones Únicas",
-    "summary": "Nvidia experimentó bruscas caídas seguidas de una rápida recuperación, un comportamiento volátil que expone los riesgos inherentes a los ETFs de una sola acción. Este evento subraya la importancia de comprender los peligros de la inversión concentrada en el mercado actual.",
-    "editorialComment": "La montaña rusa de Nvidia nos recuerda que la gestión del riesgo es clave en cualquier inversión, especialmente en productos de alta volatilidad. Comprender cómo la fluctuación de los mercados impacta sus rendimientos a largo plazo es fundamental para una estrategia sólida. Utilice nuestra calculadora de interés compuesto para simular diferentes escenarios y entender el verdadero potencial de crecimiento de su capital, incluso frente a la incertidumbre del mercado.",
-    "relatedTool": "tab-interes",
-    "sourceName": "CNBC Finance",
-    "sourceUrl": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "date": "26 de noviembre de 2026",
-    "timestamp": 1795715866648,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>Las recientes fluctuaciones de Nvidia han capturado la atención de los mercados financieros, con la tecnológica experimentando drásticas caídas seguidas de recuperaciones sorprendentemente rápidas. Esta marcada volatilidad subraya la naturaleza impredecible de las acciones individuales, incluso las de gigantes como Nvidia. Para los inversores, este comportamiento errático sirve como una potente advertencia sobre los riesgos inherentes, especialmente cuando se canalizan a través de vehículos de inversión que magnifican estos movimientos.</p><p>Expertos como Mike Akins de ETF Action y Will Rhind de GraniteShares han expresado su preocupación, señalando que los ETFs de una sola acción exponen a los inversores a un riesgo concentrado sin la diversificación que ofrecen los ETFs tradicionales. Estos productos, diseñados para ofrecer exposición apalancada o inversa a un solo valor, pueden generar rendimientos espectaculares, pero también pérdidas devastadoras en un corto periodo. La historia de Nvidia es un claro ejemplo de cómo la euforia puede transformarse rápidamente en temor, y viceversa, impactando desproporcionadamente a quienes invierten a través de estos instrumentos especializados.</p><p>Más allá del caso específico de Nvidia, esta situación resalta la importancia crítica de la educación financiera y la gestión de riesgos para todos los inversores. La búsqueda de rendimientos rápidos a menudo lleva a la exposición a productos de alta complejidad y volatilidad. La experiencia con Nvidia debería impulsar a los inversores a reevaluar sus carteras, priorizar la diversificación y comprender a fondo los instrumentos en los que depositan su capital, asegurando que sus estrategias de inversión estén alineadas con sus objetivos financieros a largo plazo y su tolerancia al riesgo.</p>"
   }
 ]
