@@ -1,5 +1,47 @@
 [
   {
+    "id": "noticia-1797588617177-453",
+    "category": "Bolsa de Valores",
+    "title": "Actualidad: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry en español",
+    "summary": "Resumen de mercados: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
+    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "CNBC Finance",
+    "sourceUrl": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "date": "18 de diciembre de 2026",
+    "timestamp": 1797588617185,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El evento sobre <strong>\"Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
+  },
+  {
+    "id": "noticia-1797588618916-102",
+    "category": "Mercados",
+    "title": "Financiamiento productivo: cómo los sistemas públicos de garantías destraban el crédito a largo plazo",
+    "summary": "El acceso al crédito a largo plazo sigue siendo un obstáculo crítico para el crecimiento empresarial. Sin embargo, la expansión de los sistemas públicos de garantías comienza a dinamizar las inversiones reales frente a las restricciones de la banca tradicional.",
+    "editorialComment": "Para las empresas y profesionales que buscan expandir sus operaciones y necesitan planificar sus compromisos financieros a largo plazo, la gestión eficiente del capital es fundamental. Te invitamos a utilizar nuestra calculadora de interés compuesto para proyectar el crecimiento de tus inversiones y optimizar tu estrategia financiera.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Infobae",
+    "sourceUrl": "https://www.infobae.com/economia/2026/12/17/garantias-para-el-desarrollo-un-aporte-publico-al-financiamiento-productivo/",
+    "date": "18 de diciembre de 2026",
+    "timestamp": 1797588618916,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El acceso al financiamiento de largo plazo continúa siendo uno de los mayores desafíos para el desarrollo económico y la consolidación del sector productivo. Las exigencias y rigideces del sistema bancario tradicional suelen dejar fuera a numerosos proyectos de inversión real que necesitan liquidez y respaldo para materializarse.</p><p>En este escenario, la consolidación de esquemas y herramientas basadas en garantías públicas se posiciona como un puente estratégico. Al mitigar el riesgo de incobrabilidad para las entidades financieras, estos mecanismos permiten reducir las barreras de entrada al crédito y dinamizar sectores clave de la economía que antes encontraban serios obstáculos para financiarse.</p><p>Para los analistas y actores del mercado, potenciar este tipo de instrumentos es vital para reactivar la inversión de capital fijo. A medida que se perfeccionen estos mecanismos de respaldo estatal y mixto, las empresas tendrán un acceso más previsible y sostenible a los recursos necesarios para impulsar su competitividad a largo plazo.</p>"
+  },
+  {
+    "id": "noticia-1797588620782-671",
+    "category": "Bolsa de Valores",
+    "title": "Keurig Dr Pepper recibe impulso en bolsa: BTIG fija precio objetivo de 41 dólares",
+    "summary": "La firma de análisis BTIG ha iniciado la cobertura sobre las acciones de Keurig Dr Pepper (KDP) otorgando una recomendación de compra. Los analistas establecieron un precio objetivo ambicioso de 41 dólares por acción para el gigante de las bebidas.",
+    "editorialComment": "La decisión de invertir en acciones con potencial de crecimiento como KDP requiere una planificación financiera a largo plazo y una estrategia clara de acumulación de capital. Para evaluar cómo el rendimiento de tus inversiones puede crecer exponencialmente con el tiempo, te invitamos a utilizar nuestra calculadora de interés compuesto y proyectar tus ganancias futuras.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://es.investing.com/news/analyst-ratings/btig-inicia-cobertura-de-kdp-con-recomendacion-de-compra-y-objetivo-de-41-dolares-93CH-3969839",
+    "date": "18 de diciembre de 2026",
+    "timestamp": 1797588620783,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El mercado bursátil ha recibido con optimismo el reciente anuncio de la firma de análisis BTIG, la cual ha iniciado formalmente la cobertura de Keurig Dr Pepper (KDP) bajo una recomendación de compra. Los expertos detrás de esta calificación han fijado un precio objetivo de 41 dólares por acción, lo que refleja una sólida confianza en los fundamentos de negocio y la capacidad de generación de flujo de caja de la compañía de bebidas y alimentación.</p><p>Este respaldo por parte de analistas de Wall Street suele influir de manera directa en el sentimiento de los inversores institucionales y minoristas, impulsando el volumen de negociación del valor en las últimas sesiones. Keurig Dr Pepper continúa demostrando resiliencia en un entorno macroeconómico desafiante, marcado por presiones inflacionarias y cambios en los hábitos de consumo, destacando por su sólido portafolio de marcas reconocidas globalmente.</p><p>Para los inversores particulares que buscan diversificar sus carteras con valores de consumo defensivos y con potencial de revalorización, noticias como esta representan una oportunidad clave para reevaluar sus estrategias de asignación de activos. Analizar el rendimiento histórico de las acciones y proyectar su evolución en escenarios de rentabilidad es fundamental antes de tomar cualquier decisión de inversión en el mercado de valores actual.</p>"
+  },
+  {
     "id": "noticia-1797563180290-859",
     "category": "Mercados",
     "title": "Ciberseguridad con IA: Por qué las empresas emergentes ganan terreno frente a las grandes amenazas",
@@ -306,47 +348,5 @@
     "timestamp": 1797355923208,
     "author": "Editorial Pulso Finanzas",
     "body": "<p>La economía de China volvió a mostrar señales claras de estancamiento al cierre del mes de noviembre, según los últimos datos oficiales publicados. Los indicadores clave de actividad, liderados por un persistente desplome en la inversión, se ubicaron muy por debajo de las previsiones de los mercados internacionales, encendiendo las alarmas sobre la salud financiera del gigante asiático.</p><p>Este bache en la segunda economía más grande del mundo no solo afecta el consumo interno y las ventas minoristas del país, sino que genera una onda expansiva en los mercados globales. La menor demanda de materias primas y la incertidumbre en torno a la efectividad de los estímulos gubernamentales continúan presionando a la baja las perspectivas de crecimiento global para el cierre del año.</p><p>Los analistas financieros coinciden en que la debilidad estructural en sectores clave como el inmobiliario y el industrial sigue sin encontrar un suelo definitivo. Para los inversores y ahorradores, este escenario subraya la importancia de diversificar carteras y mantener una estrategia financiera sólida ante los vaivenes de la economía internacional.</p>"
-  },
-  {
-    "id": "noticia-1797355928776-816",
-    "category": "Mercados",
-    "title": "Déficit de infraestructura en Argentina: El contraste entre el superávit fiscal y el estado crítico de las rutas",
-    "summary": "Un reciente relevamiento reveló que la mitad de las rutas nacionales en Argentina se encuentran en condiciones malas o regulares. Expertos advierten sobre el impacto negativo que este déficit de infraestructura vial genera en la competitividad económica del país.",
-    "editorialComment": "La tensión entre lograr un equilibrio fiscal y mantener las inversiones públicas necesarias pone a prueba la salud financiera a largo plazo de la economía argentina. Para blindar tus finanzas personales y proteger tus ahorros de estos desequilibriosa nivel macroeconómico, te recomendamos utilizar nuestra plantilla de ahorro inteligente para optimizar tu presupuesto mensual.",
-    "relatedTool": "tab-plantillas",
-    "sourceName": "Infobae",
-    "sourceUrl": "https://www.infobae.com/economia/2026/12/15/tenemos-superavit-fiscal-pero-deficit-de-infraestructura-la-critica-por-el-estado-de-las-rutas-argentinas/",
-    "date": "15 de diciembre de 2026",
-    "timestamp": 1797355928776,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El escenario económico argentino actual presenta una paradoja compleja que genera debate entre analistas y especialistas viales. Mientras que el Gobierno celebra la consecución del superávit fiscal como pilar de su gestión macroeconómica, diversos sectores señalan un alarmante rezago en la inversión pública, evidenciado especialmente en el deterioro de la red vial nacional.</p><p>Según un reciente relevamiento técnico analizado por el especialista Pablo Torres Barthe, aproximadamente la mitad de las rutas del país operan bajo condiciones que van de regulares a malas. Esta situación no sólo incrementa de forma exponencial los costos logísticos para el sector productivo y agropecuario, sino que también eleva el riesgo de accidentes viales, afectando directamente la eficiencia económica general.</p><p>A medida que el Estado prioriza el ajuste fiscal para cumplir con sus metas financieras, el desafío radica en encontrar un mecanismo de financiamiento sostenible —como la reactivación de asociaciones público-privadas— que permita sanear el déficit de infraestructura sin descuidar el equilibrio de las cuentas públicas, un factor clave para recuperar la confianza de los mercados.</p>"
-  },
-  {
-    "id": "noticia-1797355935303-423",
-    "category": "Bolsa de Valores",
-    "title": "Confianza directiva en Culp: El CEO adquiere acciones por más de 18.000 dólares",
-    "summary": "El presidente y director ejecutivo de Culp ha realizado una compra de acciones de la propia compañía valorada en 18.440 dólares. Este movimiento refleja un fuerte compromiso y respaldo del máximo responsable hacia el futuro financiero de la empresa.",
-    "editorialComment": "Las compras de acciones por parte de ejecutivos suelen ser una señal alcista que inspira confianza en los inversores particulares. Si estás evaluando añadir valores bursátiles a tu cartera y quieres proyectar el crecimiento de tu dinero a largo plazo, te invitamos a utilizar nuestra calculadora de interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://es.investing.com/news/insider-trading-news/el-presidente-y-director-ejecutivo-de-culp-compra-18440-dolares-en-acciones-de-la-empresa-93CH-3966337",
-    "date": "15 de diciembre de 2026",
-    "timestamp": 1797355935304,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>En una reciente transacción que ha captado la atención del mercado bursátil, el presidente y director ejecutivo de Culp ha demostrado su confianza en el modelo de negocio de la compañía al adquirir un paquete de acciones valorado en 18.440 dólares. Este tipo de operaciones, conocidas como compras de <i>insiders</i>, son monitoreadas de cerca por los inversores, ya que suelen indicar que la directiva percibe un valor infravalorado en la cotización actual o un panorama positivo para los próximos trimestres.</p><p>Para los mercados, la decisión de un CEO de arriesgar su propio capital comprando acciones de la firma que dirige es interpretada tradicionalmente como un fuerte voto de confianza. En un contexto económico donde la volatilidad y la incertidumbre macroeconómica a menudo frenan la inversión, estas señales internas ayudan a equilibrar la percepción del inversor minorista, reforzando la tesis de que la gestión interna está alineada con la creación de valor para el accionista.</p><p>A medida que la compañía navega por los desafíos del sector, los movimientos de su cúpula directiva seguirán siendo un termómetro clave para medir la salud corporativa. Analizar el comportamiento de los directivos permite a los inversores tomar decisiones más informadas, integrando estas señales dentro de una estrategia de diversificación y planificación financiera sólida y orientada al crecimiento a largo plazo.</p>"
-  },
-  {
-    "id": "noticia-1797279076193-168",
-    "category": "Bolsa de Valores",
-    "title": "El frenazo de la IA: JPMorgan advierte sobre el techo en la inversión de infraestructuras",
-    "summary": "El responsable global de fusiones y adquisiciones de JPMorgan, Charlie Bouckaert, advierte que el gasto en infraestructura de inteligencia artificial alcanzará su velocidad máxima en 2027. A partir de ese momento, el ritmo de inversión se estancará debido a diversas limitaciones técnicas y económicas.",
-    "editorialComment": "Este posible punto de inflexión en el sector tecnológico nos recuerda la importancia de diversificar nuestras inversiones y gestionar el riesgo a largo plazo. Utiliza nuestra calculadora de interés compuesto para proyectar cómo una estrategia de inversión equilibrada puede proteger tu capital ante los cambios del mercado.",
-    "relatedTool": "tab-interes",
-    "sourceName": "CNBC Finance",
-    "sourceUrl": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-    "date": "14 de diciembre de 2026",
-    "timestamp": 1797279076205,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El frenesí inversor en inteligencia artificial podría estar más cerca de su límite de lo que muchos inversores anticipan. Según declaraciones recientes de Charlie Bouckaert, jefe global de fusiones y adquisiciones de JPMorgan Chase, el gasto masivo en centros de datos y hardware especializado se encamina hacia un techo de cristal que comenzará a notarse de forma clara en los próximos años.</p><p>Este fenómeno de 'máxima velocidad' previsto para 2027 responde principalmente a cuellos de botella estructurales, tales como la disponibilidad limitada de energía eléctrica, restricciones en la cadena de suministro de semiconductores avanzados y la propia capacidad de monetización de las empresas. Cuando estas limitaciones comiencen a operar de forma simultánea, es previsible que el crecimiento exponencial del gasto ceda paso a una fase de meseta.</p><p>Para los mercados de valores, esta transición plantea importantes interrogantes sobre la valoración de las grandes tecnológicas que han liderado las subidas bursátiles recientes. Los inversores deberán replantearse sus estrategias de asignación de activos, priorizando aquellas compañías con modelos de negocio sólidos y flujos de caja estables más allá de la mera euforia por el desarrollo tecnológico.</p>"
   }
 ]
