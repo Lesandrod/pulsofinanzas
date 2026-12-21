@@ -1,5 +1,47 @@
 [
   {
+    "id": "noticia-1797852027466-787",
+    "category": "Mercados",
+    "title": "Howard Lutnick se aferra al Departamento de Comercio: bajan las apuestas de su salida tras el Congreso",
+    "summary": "Las probabilidades en los mercados de predicción sobre la salida de Howard Lutnick del Departamento de Comercio cayeron tras una audiencia en el Senado. Los legisladores lo interrogaron sobre los controles a la exportación de chips, mientras que el presidente Donald Trump respaldó su defensa.",
+    "editorialComment": "La volatilidad en los mercados y los cambios regulatorios demuestran la importancia de mantener una sólida salud financiera personal ante cualquier escenario político. Te recomendamos utilizar nuestra plantilla de ahorro en Excel para estructurar tus presupuestos y proteger tu capital frente a la incertidumbre económica global.",
+    "relatedTool": "tab-plantillas",
+    "sourceName": "CNBC Finance",
+    "sourceUrl": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "date": "21 de diciembre de 2026",
+    "timestamp": 1797852027475,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>Las apuestas en los mercados de predicción han registrado un giro importante luego de que el secretario de Comercio, Howard Lutnick, compareciera ante el Senado de Estados Unidos. Los legisladores sometieron a Lutnick a un intenso interrogatorio centrado en las políticas de controles a la exportación de semiconductores, un tema clave para la relación comercial y tecnológica global.</p><p>A pesar de la presión ejercida por los comités senatoriales, el presidente Donald Trump salió en defensa del funcionario, asegurando que Lutnick se defendió de manera sobresaliente durante la sesión. Este espaldarazo político calmó las expectativas de su destitución o renuncia inmediata, reflejándose de forma directa en las plataformas de pronóstico, donde las probabilidades de su salida cayeron de manera abrupta.</p><p>Este tipo de eventos políticos y regulatorios suelen generar ondas expansivas en los mercados financieros, afectando especialmente al sector tecnológico y de semiconductores. Para los inversores y ciudadanos, monitorear estas tensiones geopolíticas es fundamental, ya que las decisiones en Washington terminan repercutiendo en la estabilidad de las inversiones y en la economía general del país.</p>"
+  },
+  {
+    "id": "noticia-1797852029919-359",
+    "category": "Mercados",
+    "title": "Actualidad: Cómo funcionarán los bancos con el paro de la CGT y en qué horario atenderán al público las sucursales en español",
+    "summary": "Resumen de mercados: Cómo funcionarán los bancos con el paro de la CGT y en qué horario atenderán al público las sucursales. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
+    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Infobae",
+    "sourceUrl": "https://www.infobae.com/economia/2026/12/21/como-funcionaran-los-bancos-con-el-paro-de-la-cgt-y-en-que-horario-atenderan-al-publico-las-sucursales/",
+    "date": "21 de diciembre de 2026",
+    "timestamp": 1797852029919,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El evento sobre <strong>\"Cómo funcionarán los bancos con el paro de la CGT y en qué horario atenderán al público las sucursales\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
+  },
+  {
+    "id": "noticia-1797852032720-39",
+    "category": "Bolsa de Valores",
+    "title": "Vistra y X-Energy se disparan en bolsa: Cómo aprovechar el boom nuclear impulsado por Amazon",
+    "summary": "Las acciones de las empresas energéticas Vistra y X-Energy experimentaron un fuerte repunte en el mercado bursátil tras anunciar un acuerdo estratégico en materia nuclear con Amazon. Este movimiento refleja el creciente interés de las grandes tecnológicas por asegurar fuentes de energía limpias y estables para sus centros de datos.",
+    "editorialComment": "El auge de la inversión en el sector energético demuestra la importancia de diversificar nuestra cartera para obtener rendimientos a largo plazo. Te invitamos a utilizar nuestra calculadora de interés compuesto para proyectar cómo el crecimiento de estos valores puede potenciar tus inversiones futuras.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253",
+    "date": "21 de diciembre de 2026",
+    "timestamp": 1797852032721,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El mercado de valores ha reaccionado con gran optimismo ante la reciente alianza estratégica entre Amazon y las compañías del sector energético Vistra y X-Energy. Este acuerdo busca potenciar el suministro de energía nuclear, un recurso clave para sostener la masiva demanda eléctrica que requieren los centros de datos dedicados a la inteligencia artificial y la computación en la nube.</p><p>Para los inversores, este tipo de noticias evidencian una transformación profunda en el mercado bursátil, donde las empresas tecnológicas y las energéticas estrechan lazos para garantizar un futuro sostenible. La apuesta por la energía nuclear no solo asegura operaciones ininterrumpidas para los gigantes tecnológicos, sino que también abre nuevas oportunidades de crecimiento para los accionistas de Vistra y X-Energy.</p><p>Ante este escenario de alta volatilidad y grandes oportunidades en la bolsa, resulta fundamental que los inversores analicen cuidadosamente sus estrategias de asignación de capital. Evaluar el horizonte temporal y el rendimiento potencial de estos sectores emergentes es clave para maximizar la rentabilidad sin asumir riesgos desmedidos en la economía actual.</p>"
+  },
+  {
     "id": "noticia-1797822085120-221",
     "category": "Mercados",
     "title": "La Reserva Federal evalúa eliminar su famoso 'dot plot': ¿Qué reemplazará las proyecciones de tasas?",
@@ -306,47 +348,5 @@
     "timestamp": 1797673475666,
     "author": "Editorial Pulso Finanzas",
     "body": "<p>El evento sobre <strong>\"New York Fed President Williams says AI-driven inflation likely will require higher interest rates\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
-  },
-  {
-    "id": "noticia-1797673478110-905",
-    "category": "Mercados",
-    "title": "Actualidad: El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran en español",
-    "summary": "Resumen de mercados: El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
-    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Infobae",
-    "sourceUrl": "https://www.infobae.com/economia/2026/12/19/el-ano-electoral-amenaza-con-recalentar-la-demanda-de-dolares-que-hacen-los-argentinos-con-los-billetes-que-compran/",
-    "date": "19 de diciembre de 2026",
-    "timestamp": 1797673478111,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El evento sobre <strong>\"El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
-  },
-  {
-    "id": "noticia-1797673480244-228",
-    "category": "Mercados",
-    "title": "Actualidad: Consilium Frontier compra 1.000.000 de dólares en acciones de Fusemachines en español",
-    "summary": "Resumen de mercados: Consilium Frontier compra 1.000.000 de dólares en acciones de Fusemachines. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
-    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://es.investing.com/news/insider-trading-news/consilium-frontier-compra-1000000-de-dolares-en-acciones-de-fusemachines-93CH-3970728",
-    "date": "19 de diciembre de 2026",
-    "timestamp": 1797673480244,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El evento sobre <strong>\"Consilium Frontier compra 1.000.000 de dólares en acciones de Fusemachines\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
-  },
-  {
-    "id": "noticia-1797649210020-764",
-    "category": "Criptomonedas",
-    "title": "Soldado de EE. UU. condenado por fraude electrónico tras apuestas en Polymarket sobre redada a Maduro",
-    "summary": "Gannon Ken Van Dyke fue declarado culpable de fraude electrónico en un caso de apuestas en Polymarket relacionado con una redada contra Maduro. A pesar de esta condena, el acusado resultó absuelto de otros cuatro cargos vinculados a las operaciones financieras realizadas.",
-    "editorialComment": "Casos como este demuestran la importancia de mantener una gestión de riesgos rigurosa y proteger tu patrimonio ante decisiones financieras impulsivas o especulativas. Para planificar mejor tus inversiones y asegurar un crecimiento financiero estable, te recomendamos utilizar nuestra calculadora de interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "CNBC Finance",
-    "sourceUrl": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    "date": "19 de diciembre de 2026",
-    "timestamp": 1797649210033,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>Un tribunal estadounidense ha emitido un veredicto en el caso contra Gannon Ken Van Dyke, un soldado del ejército de EE. UU. que fue condenado por el delito de fraude electrónico. La acusación principal giraba en torno a las apuestas realizadas en la plataforma de predicciones Polymarket, específicamente vinculadas a una redada militar contra Nicolás Maduro, un evento que atrajo la atención de los mercados especulativos descentralizados.</p><p>A pesar de la gravedad de la condena por fraude electrónico, el jurado decidió absolver a Van Dyke de otros cuatro cargos adicionales que también estaban relacionados con las operaciones bursátiles y de apuestas que se le imputaban. Este fallo destaca los crecientes desafíos legales y regulatorios que enfrentan las plataformas de mercados de predicción y las criptomonedas, donde la delgada línea entre la especulación y el uso de información privilegiada o fraude sigue bajo estricto escrutinio.</p><p>Este suceso subraya la necesidad de una mayor vigilancia en los mercados financieros emergentes y en las plataformas basadas en blockchain, donde la anonimidad a menudo choca con las normativas federales. Para los inversores y entusiastas de los criptoactivos, la noticia sirve como un recordatorio de que la especulación en eventos geopolíticos conlleva riesgos legales significativos que van más allá de la simple volatilidad del mercado.</p>"
   }
 ]
