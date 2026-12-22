@@ -1,5 +1,47 @@
 [
   {
+    "id": "noticia-1797973761659-497",
+    "category": "Criptomonedas",
+    "title": "Soldado estadounidense condenado por fraude electrónico en apuestas de Polymarket sobre redada a Maduro",
+    "summary": "Gannon Ken Van Dyke fue declarado culpable de fraude electrónico tras realizar apuestas en la plataforma Polymarket vinculadas a una incursión contra Nicolás Maduro. Sin embargo, el acusado fue absuelto de otros cuatro cargos relacionados con sus operaciones bursátiles.",
+    "editorialComment": "Este caso demuestra los riesgos legales y financieros de especular con eventos geopolíticos de alto riesgo en mercados de predicción descentralizados. Para gestionar mejor tu propio capital y evitar movimientos impulsivos, te invitamos a planificar tus inversiones a largo plazo utilizando nuestra calculadora de interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "CNBC Finance",
+    "sourceUrl": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "date": "22 de diciembre de 2026",
+    "timestamp": 1797973761669,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>Un jurado federal ha emitido un veredicto en el caso de Gannon Ken Van Dyke, un soldado del ejército de EE. UU. que enfrentaba múltiples cargos por realizar operaciones financieras especulativas. Van Dyke fue hallado culpable de fraude electrónico tras utilizar información y colocar apuestas específicas en la plataforma de predicción Polymarket, centradas en una supuesta redada militar contra el mandatario venezolano Nicolás Maduro.</p><p>A pesar de la condena por el cargo de fraude electrónico, el tribunal decidió absolver a Van Dyke de otros cuatro cargos adicionales con los que también se le acusaba en relación con las transacciones financieras realizadas. El caso ha puesto bajo la lupa regulatoria a los mercados de predicción basados en criptomonedas, cuestionando la legalidad y la ética de apostar con dinero real sobre eventos geopolíticos delicados y de seguridad nacional.</p><p>Este veredicto marca un precedente importante sobre cómo las autoridades judiciales están monitoreando las actividades financieras en plataformas digitales emergentes. Para los inversores y analistas económicos, el suceso subraya la creciente necesidad de transparencia regulatoria en el ecosistema cripto y la importancia de mantener prácticas financieras estrictamente legales y éticas en cualquier mercado.</p>"
+  },
+  {
+    "id": "noticia-1797973765847-480",
+    "category": "Mercados",
+    "title": "Dólares bajo el colchón en Argentina: cuánto capital privado hay fuera del sistema financiero",
+    "summary": "Analizamos el volumen real de moneda extranjera que los ahorristas argentinos guardan fuera de los bancos tradicionales. Este fenómeno impacta de forma directa sobre las reservas internacionales y el pulso de la economía local.",
+    "editorialComment": "Ante la marcada tendencia de los argentinos a atesorar divisas fuera del sistema bancario, resulta fundamental contar con una estrategia clara para organizar tus finanzas personales. Te invitamos a descargar nuestra plantilla de ahorro en Excel para planificar tus metas financieras de manera efectiva y proteger tu patrimonio.",
+    "relatedTool": "tab-plantillas",
+    "sourceName": "Infobae",
+    "sourceUrl": "https://www.infobae.com/economia/2026/12/22/ahorrar-en-billetes-verdes-cuantos-dolares-tienen-los-argentinos-debajo-del-colchon/",
+    "date": "22 de diciembre de 2026",
+    "timestamp": 1797973765847,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El hábito histórico de los argentinos de atesorar sus ahorros en moneda extranjera fuera del sistema bancario representa una porción colosal de la economía real. Informes recientes vuelven a poner la lupa sobre la monumental cifra de dólares que descansan en el circuito informal, comúnmente conocido como 'bajo el colchón'.</p><p>Esta dinámica no solo refleja la persistente desconfianza hacia las instituciones financieras locales, sino que también ejerce una presión directa sobre la macroeconomía y la lectura de las reservas reales disponibles. Tras los movimientos generados por el blanqueo de capitales, el mapa de la tenencia privada de divisas experimenta nuevas mediciones y desafíos estructurales.</p><p>Para el inversor y el ahorrista de a pie, comprender estas métricas es vital para dimensionar el verdadero tamaño del mercado cambiario paralelo. En un contexto donde la liquidez en moneda dura define gran parte del pulso financiero, gestionar adecuadamente los recursos propios se vuelve la herramienta más eficaz de defensa patrimonial.</p>"
+  },
+  {
+    "id": "noticia-1797973774333-183",
+    "category": "Mercados",
+    "title": "Actualidad: El director ejecutivo de Consumers Bancorp compra 2.373 dólares en acciones en español",
+    "summary": "Resumen de mercados: El director ejecutivo de Consumers Bancorp compra 2.373 dólares en acciones. Los analistas financieros de Pulso Finanzas siguen de cerca las repercusiones de este evento en las carteras de ahorro de Latinoamérica.",
+    "editorialComment": "El mercado bursátil se ve fuertemente impulsado por empresas de alto rendimiento. A largo plazo, invertir de manera constante en el mercado bursátil permite ganarle a la inflación por medio del interés compuesto.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://es.investing.com/news/insider-trading-news/el-director-ejecutivo-de-consumers-bancorp-compra-2373-dolares-en-acciones-93CH-3973008",
+    "date": "22 de diciembre de 2026",
+    "timestamp": 1797973774333,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El evento sobre <strong>\"El director ejecutivo de Consumers Bancorp compra 2.373 dólares en acciones\"</strong> ha generado diversas opiniones en los mercados internacionales. Analistas sugieren cautela ante las próximas decisiones corporativas.</p><p>Las carteras de inversión a nivel regional se preparan para fluctuaciones a corto plazo. Se recomienda a los ahorradores mantener una parte líquida en fondos de emergencia.</p>"
+  },
+  {
     "id": "noticia-1797953033306-336",
     "category": "Bolsa de Valores",
     "title": "Actualidad: Capital One to buy Cars.com for about $993 million en español",
@@ -306,47 +348,5 @@
     "timestamp": 1797760144135,
     "author": "Editorial Pulso Finanzas",
     "body": "<p>El presidente de la Reserva Federal de Chicago, Austan Goolsbee, ha encendido las alarmas en los mercados financieros al advertir que la rápida adopción y expansión de la inteligencia artificial podría representar una amenaza inflacionaria 'peligrosa'. Durante sus recientes declaraciones, el funcionario destacó que, si bien la economía muestra alivio en sectores tradicionales como la energía y los aranceles, la masificación de nuevas tecnologías plantea desafíos imprevistos en la estructura de costos y precios.</p><p>Esta advertencia de la Fed complica el panorama para la política monetaria a corto y mediano plazo, sugiriendo que el banco central estadounidense mantendrá una postura cautelosa ante futuras recortes de tasas de interés. Los analistas señalan que la transición digital y la alta demanda energética requerida por los centros de datos de IA podrían mantener presiones alcistas en la economía global, desafiando las previsiones tradicionales de los reguladores financieros.</p><p>Para los inversores y ciudadanos de a pie, este tipo de advertencias subrayan la importancia de anticiparse a los ciclos económicos. Proteger los ahorros mediante una planificación financiera estricta y herramientas de gestión presupuestaria se vuelve indispensable para mitigar el impacto de cualquier repunte inflacionario imprevisto derivado de las nuevas tendencias tecnológicas.</p>"
-  },
-  {
-    "id": "noticia-1797760147355-515",
-    "category": "Mercados",
-    "title": "Impacto Económico 2026: Cómo el plan de Bessent y el fin de las PASO potencian al Gobierno",
-    "summary": "El oficialismo cierra el año con un notable impulso financiero y político gracias al respaldo internacional y los cambios electorales. Sin embargo, los analistas advierten que la estabilidad y el crecimiento moderado serán indispensables para el año electoral.",
-    "editorialComment": "Frente a este nuevo escenario de realineamiento económico y las proyecciones para el año electoral, resulta fundamental gestionar tus finanzas personales con precisión milimétrica. Te invitamos a utilizar nuestra calculadora de interés compuesto para proyectar tus ahorros e inversiones de cara a los próximos meses.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Infobae",
-    "sourceUrl": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
-    "date": "20 de diciembre de 2026",
-    "timestamp": 1797760147355,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El escenario político y económico de cara al año electoral ha experimentado un giro significativo tras la combinación de un fuerte respaldo financiero externo y modificaciones estructurales en el calendario electoral. El denominado 'cheque de Bessent' y la supresión de las Primarias Abiertas, Simultáneas y Obligatorias (PASO) han dotado al oficialismo de herramientas clave para consolidar su posición de cara a los comicios venideros.</p><p>A pesar de este renovado impulso, los expertos en mercados y finanzas señalan que el optimismo actual debe traducirse en resultados tangibles en la economía real. Consolidar de manera definitiva la estabilidad cambiaria y lograr tasas de crecimiento, aunque sean moderadas, se perfilan como los desafíos ineludibles que el Gobierno deberá superar para asegurar el favor del electorado.</p><p>En el plano macroeconómico, los inversores y ciudadanos siguen de cerca la evolución de estas variables, sabiendo que el humor social estará fuertemente atado al poder adquisitivo y al control de la inflación. El cierre de este ciclo deja al oficialismo en una posición de mayor fortaleza, pero con un margen de maniobra estrecho donde cada decisión económica pesará decisivamente en las urnas.</p>"
-  },
-  {
-    "id": "noticia-1797760149305-733",
-    "category": "Bolsa de Valores",
-    "title": "Movimientos en Wall Street: Mario Gabelli vende 58.000 dólares en acciones del Bancroft Fund",
-    "summary": "El reconocido inversor Mario Gabelli ha realizado una desinversión por valor de 58.000 dólares en títulos del Bancroft Fund. Este tipo de transacciones por parte de figuras destacadas del sector siempre atraen la atención de los analistas de mercado.",
-    "editorialComment": "Aunque se trata de una suma menor para un gestor de su calibre, cualquier ajuste en carteras de renombre nos recuerda la importancia de monitorizar nuestros propios activos a largo plazo. Utiliza nuestra calculadora de interés compuesto para proyectar cómo el rendimiento constante puede hacer crecer tu capital de manera inteligente.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://es.investing.com/news/insider-trading-news/mario-gabelli-vende-58000-dolares-en-acciones-del-bancroft-fund-93CH-3970858",
-    "date": "20 de diciembre de 2026",
-    "timestamp": 1797760149306,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>En una reciente operación de compraventa con información privilegiada (insider trading), el célebre gestor de fondos Mario Gabelli ha vendido acciones del Bancroft Fund por un total aproximado de 58.000 dólares. Aunque la cifra es modesta dentro de las grandes ligas de Wall Street, los movimientos de inversores institucionales de este peso suelen ser analizados minuciosamente por los pequeños inversores que buscan pistas sobre el sentimiento del mercado.</p><p>El Bancroft Fund es un fondo cerrado que invierte principalmente en valores convertibles y renta variable, buscando generar ingresos y revalorización del capital a largo plazo. Las decisiones de desinversión en este tipo de vehículos pueden responder a estrategias de rebalanceo de cartera o a una gestión táctica de la liquidez frente a la actual volatilidad macroeconómica global.</p><p>Para los inversores particulares, noticias como esta subrayan la necesidad de mantener una estrategia financiera sólida y disciplinada. Analizar los movimientos de los grandes actores del mercado ayuda a entender las tendencias, pero el éxito financiero personal siempre dependerá de una planificación adecuada y del uso de herramientas de proyección a futuro.</p>"
-  },
-  {
-    "id": "noticia-1797734768026-936",
-    "category": "Mercados",
-    "title": "Revolución en la Banca Privada: JPMorgan Equipa a sus Asesores con un Ejército de Agentes de IA",
-    "summary": "JPMorgan ha comenzado a dotar a sus casi 11,000 asesores patrimoniales con más de 25 agentes de inteligencia artificial cada uno. Este sistema innovador ha sido diseñado específicamente para imitar las estrategias y comportamientos de sus mejores banqueros.",
-    "editorialComment": "La automatización y la optimización de los rendimientos son claves tanto para los ultra ricos como para las finanzas personales del día a día. Para gestionar mejor tus recursos y planificar tu crecimiento financiero, te invitamos a utilizar nuestra calculadora de interés compuesto y maximizar tus ahorros.",
-    "relatedTool": "tab-interes",
-    "sourceName": "CNBC Finance",
-    "sourceUrl": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "date": "20 de diciembre de 2026",
-    "timestamp": 1797734768040,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>JPMorgan Chase ha dado un paso sin precedentes en la integración tecnológica al desplegar un sistema masivo de agentes de inteligencia artificial para su división de gestión de patrimonios. Cada uno de los casi 11,000 asesores de la entidad contará ahora con un soporte de más de 25 avatares digitales programados para replicar las tácticas de los profesionales más exitosos del banco.</p><p>Esta estrategia busca escalar la atención personalizada y sofisticada que tradicionalmente se reservaba exclusivamente para los clientes de alto patrimonio. Al automatizar tareas analíticas y de asesoría rutinaria, la entidad financiera pretende elevar la eficiencia operativa y redefinir los estándares de servicio en la industria de la banca privada a nivel global.</p><p>El impacto de esta iniciativa trasciende las altas esferas financieras, señalando una tendencia inminente hacia la hiperpersonalización mediante IA en todos los niveles de la economía. Los expertos apuntan a que herramientas similares terminarán por democratizar el acceso a asesoramiento financiero de alta calidad, transformando profundamente la relación entre las instituciones y los inversores.</p>"
   }
 ]
