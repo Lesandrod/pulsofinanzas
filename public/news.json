@@ -1,5 +1,47 @@
 [
   {
+    "id": "noticia-1798341573029-348",
+    "category": "Mercados",
+    "title": "Howard Lutnick se fortalece en el Departamento de Comercio y bajan las apuestas sobre su salida tras audiencia en el Senado",
+    "summary": "Las probabilidades en los mercados de predicción sobre la salida del secretario de Comercio, Howard Lutnick, cayeron tras su comparecencia en el Senado. Los legisladores lo cuestionaron sobre los controles de exportación de chips de EE. UU., mientras que el presidente Donald Trump respaldó su defensa.",
+    "editorialComment": "La volatilidad en los mercados de predicción y las decisiones de política comercial demuestran la importancia de mantener una sólida salud financiera ante cualquier escenario macroeconómico. Para proteger tu capital frente a los cambios regulatorios, te recomendamos utilizar nuestra plantilla de ahorro en Excel para planificar tus finanzas personales con precisión.",
+    "relatedTool": "tab-plantillas",
+    "sourceName": "CNBC Finance",
+    "sourceUrl": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "date": "27 de diciembre de 2026",
+    "timestamp": 1798341573039,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>Las tensiones en torno a la política comercial de Estados Unidos experimentaron un giro este jueves, luego de que las probabilidades en los mercados de predicción apuntaran a una menor probabilidad de salida para el secretario de Comercio, Howard Lutnick. El funcionario enfrentó un intenso escrutinio por parte de los legisladores en el Senado, quienes centraron sus preguntas en los estrictos controles de exportación de semiconductores implementados por la administración.</p><p>A pesar de la presión bipartidista y las dudas planteadas sobre el impacto de estas restricciones en la industria tecnológica global, la postura de Lutnick pareció convencer a los sectores clave de la Casa Blanca. El propio presidente Donald Trump salió en defensa del secretario, asegurando públicamente que se defendió de manera sobresaliente ante los cuestionamientos del comité senatorial, lo que disipó temporalmente los rumores de dimisión.</p><p>Este episodio refleja cómo la incertidumbre política y regulatoria puede repercutir de inmediato en las expectativas de los inversores y en los mercados de derivados y predicción. Analistas económicos señalan que la estabilidad en puestos clave como el Departamento de Comercio es vital para mantener la previsibilidad en las cadenas de suministro de tecnología y chips, un sector crucial para el crecimiento bursátil y la economía global actual.</p>"
+  },
+  {
+    "id": "noticia-1798341574819-680",
+    "category": "Criptomonedas",
+    "title": "Bitcoin y la amenaza cuántica: qué implica para tu inversión tras la última subida",
+    "summary": "Bitcoin registra una notable remontada en los mercados, pero los expertos advierten sobre los desafíos de seguridad que plantea la computación cuántica a largo plazo. Aunque existen soluciones criptográficas, su implementación en un sistema descentralizado genera debate sobre los tiempos de adopción.",
+    "editorialComment": "Ante la volatilidad y los riesgos tecnológicos que afectan a los activos digitales, es fundamental mantener una estrategia de inversión diversificada y disciplinada. Utiliza nuestra calculadora de interés compuesto para proyectar el crecimiento a largo plazo de tu portafolio financiero de manera segura.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Infobae",
+    "sourceUrl": "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
+    "date": "27 de diciembre de 2026",
+    "timestamp": 1798341574819,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>El precio de Bitcoin ha protagonizado una sólida recuperación en las últimas jornadas, renovando el optimismo entre los inversores y acaparando la atención de los mercados globales. Sin embargo, detrás del impulso alcista resurge un debate técnico recurrente: la amenaza potencial que la computación cuántica representa para la criptografía actual basada en el algoritmo SHA-256 y las firmas ECDSA.</p><p>Especialistas en ciberseguridad señalan que, si bien la industria ya investiga y desarrolla mecanismos poscuánticos para blindar las cadenas de bloques, el principal obstáculo radica en la gobernanza. Al tratarse de un sistema descentralizado, lograr el consenso necesario entre mineros, nodos y desarrolladores para aplicar una actualización de esta magnitud es un proceso complejo que podría demorarse años.</p><p>Para los inversores de criptomonedas, esta noticia no representa un peligro inminente para el precio a corto plazo, pero sí subraya la importancia de gestionar el riesgo con cautela. En un entorno financiero dinámico donde convergen la innovación tecnológica y la incertidumbre macroeconómica, planificar con herramientas financieras adecuadas sigue siendo la mejor estrategia para proteger el capital.</p>"
+  },
+  {
+    "id": "noticia-1798341576693-919",
+    "category": "Bolsa de Valores",
+    "title": "SK Hynix acelera el mercado tecnológico: Inicia la producción en masa de sus chips HBM4E",
+    "summary": "SK Hynix ha dado un paso fundamental en la industria de semiconductores al arrancar la producción en masa de sus avanzados chips HBM4E. Este movimiento estratégico busca satisfacer la creciente demanda de potencia de cálculo para Inteligencia Artificial.",
+    "editorialComment": "El avance tecnológico y el crecimiento de empresas líderes como SK Hynix ofrecen excelentes oportunidades para diversificar tu cartera de inversión a largo plazo. Utiliza nuestra calculadora de interés compuesto para proyectar cómo el rendimiento de tus inversiones en el sector tecnológico puede crecer de manera exponencial con el tiempo.",
+    "relatedTool": "tab-interes",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://es.investing.com/news/stock-market-news/sk-hynix-inicia-la-produccion-en-masa-de-sus-chips-hbm4e-de-proxima-generacion-3974563",
+    "date": "27 de diciembre de 2026",
+    "timestamp": 1798341576693,
+    "author": "Editorial Pulso Finanzas",
+    "body": "<p>La surcoreana SK Hynix se ha colocado a la vanguardia de la innovación global al confirmar el inicio de la producción en masa de sus memorias HBM4E de próxima generación. Estos chips están diseñados específicamente para superar los cuellos de botella actuales en el procesamiento de datos masivos, consolidando el dominio de la compañía en el ecosistema de la inteligencia artificial.</p><p>Este hito industrial no solo fortalece la posición financiera de SK Hynix en los mercados internacionales, sino que también ejerce una presión competitiva directa sobre otros gigantes tecnológicos como Samsung y Micron. La demanda sostenida de infraestructura para IA sigue siendo el principal motor bursátil del sector de semiconductores en lo que va del año.</p><p>Para los inversores, este tipo de desarrollos subraya la importancia de mantener una estrategia bien planificada y orientada hacia los sectores con mayor potencial de crecimiento económico. Analizar el impacto de estas tendencias en los mercados globales es clave para optimizar la rentabilidad de cualquier portafolio de inversión diversificado.</p>"
+  },
+  {
     "id": "noticia-1798326796790-707",
     "category": "Mercados",
     "title": "La Reserva Federal evalúa eliminar el 'dot plot': ¿Qué reemplazará las proyecciones de tasas de interés?",
@@ -306,47 +348,5 @@
     "timestamp": 1798170490295,
     "author": "Editorial Pulso Finanzas",
     "body": "<p>El mercado global de seguros se prepara para un escenario complejo en 2027, donde la persistencia de desastres naturales como huracanes, conflictos geopolíticos latentes y el impacto cíclico de El Niño pondrán a prueba la resiliencia de las aseguradoras. A pesar de estos factores de riesgo extremo que históricamente encarecen las primas, los analistas pronostican que las tarifas comerciales en regiones clave como Asia se mantendrán bajo presión.</p><p>Esta dinámica responde principalmente a una intensa competencia entre los proveedores de pólizas, quienes buscan captar cuota de mercado absorbiendo gran parte de la volatilidad en lugar de trasladarla íntegramente a los clientes corporativos. Sin embargo, los expertos advierten que esta tregua en los precios podría ser frágil si se materializan catástrofes de gran magnitud que alteren repentinamente los balances de las principales reaseguradoras internacionales.</p><p>Para las empresas y los inversores, este panorama subraya la necesidad de una gestión de riesgos más sofisticada y proactiva de cara a los próximos años. Comprender cómo las fluctuaciones en el sector asegurador impactan la cadena de suministro y los costos operativos globales es clave para tomar decisiones financieras acertadas en un entorno macroeconómico cada vez más desafiante.</p>"
-  },
-  {
-    "id": "noticia-1798170492915-642",
-    "category": "Bolsa de Valores",
-    "title": "Balance bursátil: ¿Cómo posicionar tu cartera ante la esperada recuperación de acciones y bonos para 2027?",
-    "summary": "Tras un año sumamente desafiante para los activos financieros, el mercado muestra signos de resiliencia gracias a un entorno global más estable y mejores expectativas económicas internas. Los inversores analizan ahora las estrategias clave para capitalizar las oportunidades de cara al próximo ciclo.",
-    "editorialComment": "Para navegar esta etapa de transición y maximizar los rendimientos de tu cartera en el mediano y largo plazo, es fundamental aplicar una estrategia de aportes sistemáticos. Te recomendamos utilizar nuestra calculadora de interés compuesto para proyectar cómo el crecimiento sostenido de tus inversiones puede transformar tus ahorros actuales en un capital significativo para los próximos años.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Infobae",
-    "sourceUrl": "https://www.infobae.com/economia/2026/12/25/acciones-y-bonos-cierran-un-ano-para-el-olvido-cuales-son-las-chances-de-recuperacion-en-2027/",
-    "date": "25 de diciembre de 2026",
-    "timestamp": 1798170492915,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El cierre del ejercicio actual deja un balance agridulce para los inversores locales e internacionales, marcado por la alta volatilidad, la incertidumbre macroeconómica y caídas generalizadas tanto en renta variable como en renta fija. Sin embargo, las últimas semanas han traído un respiro necesario impulsado por un escenario internacional menos convulso y señales internas de estabilización que han devuelto cierto optimismo al recinto bursátil.</p><p>Este cambio de tendencia abre el debate entre los analistas sobre las perspectivas de recuperación para el año 2027. Mientras que los bonos soberanos y corporativos ofrecen rendimientos atractivos para perfiles conservadores que buscan asegurar flujo, las acciones con fundamentos sólidos y valuaciones de descuento se posicionan como las grandes apuestas para los inversores dispuestos a asumir mayor riesgo a cambio de una mayor revalorización de capital.</p><p>Alinear las finanzas personales con este nuevo panorama requiere disciplina y una visión estratégica de largo plazo. Los expertos aconsejan diversificar las carteras, no comprometer capital a corto plazo que pueda necesitarse ante imprevistos y aprovechar los momentos de corrección para acumular activos con potencial de crecimiento sostenido de cara al próximo ciclo económico.</p>"
-  },
-  {
-    "id": "noticia-1798170497809-620",
-    "category": "Bolsa de Valores",
-    "title": "El Nikkei y los mercados de China caen: ¿Cómo proteger tu cartera ante la volatilidad?",
-    "summary": "Las principales bolsas asiáticas sufrieron fuertes retrocesos arrastradas por las pérdidas masivas en el sector de semiconductores. Este desplome refleja la actual fragilidad de los mercados tecnológicos internacionales.",
-    "editorialComment": "Las caídas en los mercados internacionales demuestran la importancia de diversificar y mantener una estrategia de inversión a largo plazo. Para evaluar cómo el crecimiento constante puede mitigar estos baches a lo largo del tiempo, te recomendamos utilizar nuestra calculadora de interés compuesto.",
-    "relatedTool": "tab-interes",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://es.investing.com/news/stock-market-news/el-nikkei-cae-por-las-perdidas-en-semiconductores-china-retrocede-3974478",
-    "date": "25 de diciembre de 2026",
-    "timestamp": 1798170497809,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>Las bolsas de valores de la región Asia-Pacífico cerraron con descensos generalizados, destacando la fuerte caída del índice Nikkei en Japón. El principal detonante de este retroceso fue la presión bajista sobre el sector de semiconductores, un componente vital que arrastró al resto de los valores tecnológicos tras flojos desempeños globales y preocupaciones sobre la cadena de suministro.</p><p>Paralelamente, los mercados en China también operaron en terreno negativo, reflejando la cautela de los inversores ante los datos macroeconómicos recientes y la falta de estímulos contundentes que revitalicen la confianza interna. Esta contracción simultánea en los gigantes asiáticos pone de manifiesto la alta sensibilidad de los mercados globales a los vaivenes de la industria tecnológica.</p><p>Para los inversores particulares, episodios de alta volatilidad como este recuerdan la necesidad de mantener la disciplina financiera. Reevaluar la tolerancia al riesgo y apostar por estrategias de acumulación a plazo fijo es fundamental para sortear las turbulencias bursátiles sin comprometer la salud financiera personal.</p>"
-  },
-  {
-    "id": "noticia-1798145781875-274",
-    "category": "Bolsa de Valores",
-    "title": "La IA armada impulsa la ciberseguridad como la inversión estrella para 2027, según el inversor de Airbnb Rick Heitzmann",
-    "summary": "Rick Heitzmann, fundador de FirstMark Capital, está destinando capital de forma agresiva hacia el sector de la ciberseguridad ante el imparable aumento de los ataques impulsados por inteligencia artificial. Este movimiento estratégico responde a una nueva era de amenazas digitales que obligan a reconfigurar las carteras de inversión globales.",
-    "editorialComment": "Proteger tu capital frente a la volatilidad de los mercados tecnológicos es clave para asegurar tu futuro financiero. Utiliza nuestra calculadora de interés compuesto para proyectar cómo tus inversiones a largo plazo pueden crecer de forma segura y constante.",
-    "relatedTool": "tab-interes",
-    "sourceName": "CNBC Finance",
-    "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-    "date": "24 de diciembre de 2026",
-    "timestamp": 1798145781885,
-    "author": "Editorial Pulso Finanzas",
-    "body": "<p>El panorama de la inversión tecnológica para los próximos años está experimentando un cambio de paradigma profundo, impulsado principalmente por la evolución de las amenazas digitales. Rick Heitzmann, reconocido inversor temprano en gigantes como Airbnb y socio fundador de FirstMark Capital, ha señalado que la ciberseguridad se ha convertido en su principal apuesta de cara al año 2027. Esta postura refleja una creciente preocupación en Wall Street y en las firmas de capital de riesgo sobre cómo la inteligencia artificial está siendo utilizada para perpetrar ataques informáticos más sofisticados y automatizados a escala global.</p><p>La proliferación de software malicioso impulsado por IA no solo pone en jaque a la infraestructura corporativa, sino que también representa un riesgo sistémico para la economía general y la estabilidad de los mercados financieros. A medida que las empresas de todos los sectores aumentan sus presupuestos en defensa digital para mitigar estos riesgos, las compañías especializadas en ciberseguridad se consolidan como activos refugio dentro del sector tecnológico. Para los inversores particulares, esto se traduce en una oportunidad inmejorable para diversificar sus carteras hacia nichos con una demanda estructural inelástica y creciente.</p><p>Expertos del sector coinciden en que la capacidad de adaptación de las empresas frente a estas amenazas determinará su supervivencia bursátil en el medio plazo. La advertencia de Heitzmann subraya que la seguridad ya no es un departamento secundario, sino el núcleo operativo que garantiza la continuidad del negocio en la economía digital. En consecuencia, los analistas recomiendan vigilar de cerca los fondos cotizados (ETF) y las acciones líderes en ciberseguridad como un componente esencial para equilibrar el riesgo y la rentabilidad en las carteras de inversión actuales.</p>"
   }
 ]
